@@ -2,7 +2,7 @@
 
 Public downloads for **Darker Nights (Improved)**, a 7 Days to Die lighting overhaul that makes nights and unlit interiors genuinely dark using real scene lighting (not a screen overlay).
 
-- **Latest release**: [v0.3.12](https://github.com/RBND/DarkerNights-Releases/releases/latest)
+- **Latest release**: [v0.3.18](https://github.com/RBND/DarkerNights-Releases/releases/latest)
 - **Nexus Mods**: [Darker Nights (Improved)](https://www.nexusmods.com/7daystodie/mods/14627)
 
 ## Highlights
